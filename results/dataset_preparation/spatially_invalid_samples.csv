@@ -1,0 +1,4 @@
+sample_id,uuid,reason
+03790d1a-5b9c-48ed-820d-83abbe656035_0,03790d1a-5b9c-48ed-820d-83abbe656035,Pre/post footprint mismatch: IoU=0.000000
+0719bb9d-6e70-4321-9c68-bb90fb3fa486_0,0719bb9d-6e70-4321-9c68-bb90fb3fa486,Pre/post footprint mismatch: IoU=0.000000
+cdd9e3a0-5030-49a8-ab76-4469381ee966_0,cdd9e3a0-5030-49a8-ab76-4469381ee966,Pre/post footprint mismatch: IoU=0.171177

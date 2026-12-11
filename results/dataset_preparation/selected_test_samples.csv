@@ -1,0 +1,6 @@
+sample_id,uuid,has_pre,has_post,has_mask,pre_zero_ratio,post_zero_ratio,valid_mask,burned_ratio,valid_sample,selection_method,candidate_number,spatial_group,split,exclusion_reason
+039885ad-e4f2-461e-9784-60508d0a7ab5_0,039885ad-e4f2-461e-9784-60508d0a7ab5,True,True,True,0.0,0.0,True,0.22131729125976562,True,all_samples_above_1_percent,3,group_002,test,
+317ec3fd-4dfd-4198-a177-27fc9f796e88_0,317ec3fd-4dfd-4198-a177-27fc9f796e88,True,True,True,0.0,0.0,True,0.14459991455078125,True,all_samples_above_1_percent,39,group_016,test,
+3cc39771-65bb-4f6c-9dec-df97df7db9d3_0,3cc39771-65bb-4f6c-9dec-df97df7db9d3,True,True,True,0.0,0.0,True,0.11484146118164062,True,all_samples_above_1_percent,48,group_014,test,
+a6f44bc1-d5ed-4dfb-9717-44659c7ab01f_6,a6f44bc1-d5ed-4dfb-9717-44659c7ab01f,True,True,True,0.0,0.0,True,0.5241813659667969,True,all_samples_above_1_percent,120,group_019,test,
+dfe332c3-56d3-481b-be9d-768d73e795e3_7,dfe332c3-56d3-481b-be9d-768d73e795e3,True,True,True,0.0,0.0,True,0.5686111450195312,True,all_samples_above_1_percent,176,group_011,test,

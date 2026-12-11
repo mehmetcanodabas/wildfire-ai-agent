@@ -1,0 +1,107 @@
+{
+    "dataset": "CaBuAr",
+    "sensor": "Sentinel-2",
+    "sample_count": 5,
+    "samples": [
+        {
+            "demo_id": "wildfire_01",
+            "display_name": "Wildfire 1",
+            "event_name": "S2A_MSIL2A_20220127T190641_N0400_R013_T10TEM_20220127T222142",
+            "sample_id": "039885ad-e4f2-461e-9784-60508d0a7ab5_0",
+            "spatial_group": "group_002",
+            "pre_fire_timestamp": "2021-01-19T18:57:11",
+            "post_fire_timestamp": "2022-01-27T19:06:41",
+            "center": {
+                "latitude": 42.40656377334542,
+                "longitude": -122.93802282496253
+            },
+            "geographic_bounds": {
+                "west": -123.0002432260192,
+                "south": 42.360402314508136,
+                "east": -122.87571164626974,
+                "north": 42.45269119869629
+            },
+            "metadata_path": "wildfire_01/metadata.json"
+        },
+        {
+            "demo_id": "wildfire_02",
+            "display_name": "Wildfire 2",
+            "event_name": "S2B_MSIL2A_20200923T184019_N0214_R070_T11SLC_20200923T223758",
+            "sample_id": "317ec3fd-4dfd-4198-a177-27fc9f796e88_0",
+            "spatial_group": "group_016",
+            "pre_fire_timestamp": "2019-09-24T18:41:11",
+            "post_fire_timestamp": "2020-09-23T18:40:19",
+            "center": {
+                "latitude": 38.78131645660054,
+                "longitude": -119.24354585740811
+            },
+            "geographic_bounds": {
+                "west": -119.30393084278845,
+                "south": 38.73406752662729,
+                "east": -119.18323661015965,
+                "north": 38.82853902191788
+            },
+            "metadata_path": "wildfire_02/metadata.json"
+        },
+        {
+            "demo_id": "wildfire_03",
+            "display_name": "Wildfire 3",
+            "event_name": "S2A_MSIL2A_20201210T185801_N0214_R113_T10SEH_20201210T210651",
+            "sample_id": "3cc39771-65bb-4f6c-9dec-df97df7db9d3_0",
+            "spatial_group": "group_014",
+            "pre_fire_timestamp": "2019-12-14T19:08:09",
+            "post_fire_timestamp": "2020-12-10T18:58:01",
+            "center": {
+                "latitude": 38.80284419329405,
+                "longitude": -122.94126558818296
+            },
+            "geographic_bounds": {
+                "west": -123.00023047979299,
+                "south": 38.756659879646286,
+                "east": -122.88222494156419,
+                "north": 38.848998483385635
+            },
+            "metadata_path": "wildfire_03/metadata.json"
+        },
+        {
+            "demo_id": "wildfire_04",
+            "display_name": "Wildfire 4",
+            "event_name": "S2B_MSIL2A_20200916T184939_N0214_R113_T10SFF_20200916T214557",
+            "sample_id": "a6f44bc1-d5ed-4dfb-9717-44659c7ab01f_6",
+            "spatial_group": "group_019",
+            "pre_fire_timestamp": "2019-09-17T18:50:21",
+            "post_fire_timestamp": "2020-09-16T18:49:39",
+            "center": {
+                "latitude": 36.98567368431638,
+                "longitude": -121.12847978774084
+            },
+            "geographic_bounds": {
+                "west": -121.18707752146638,
+                "south": 36.93862497640591,
+                "east": -121.06981269076994,
+                "north": 37.032697189676
+            },
+            "metadata_path": "wildfire_04/metadata.json"
+        },
+        {
+            "demo_id": "wildfire_05",
+            "display_name": "Wildfire 5",
+            "event_name": "S2A_MSIL2A_20200921T185101_N0214_R113_T10TFM_20200921T231937",
+            "sample_id": "dfe332c3-56d3-481b-be9d-768d73e795e3_7",
+            "spatial_group": "group_011",
+            "pre_fire_timestamp": "2019-09-25T19:01:19",
+            "post_fire_timestamp": "2020-09-21T18:51:01",
+            "center": {
+                "latitude": 42.38645678390195,
+                "longitude": -120.8521904075904
+            },
+            "geographic_bounds": {
+                "west": -120.91587310022979,
+                "south": 42.33919809043968,
+                "east": -120.78841693003326,
+                "north": 42.43368512395163
+            },
+            "metadata_path": "wildfire_05/metadata.json"
+        }
+    ]
+}

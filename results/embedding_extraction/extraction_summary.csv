@@ -1,0 +1,2 @@
+total_samples,existing_embeddings,new_embeddings,total_size_mib,elapsed_seconds,device,cpu_threads
+153,153,0,956.603253364563,16.85833501815796,cpu,2

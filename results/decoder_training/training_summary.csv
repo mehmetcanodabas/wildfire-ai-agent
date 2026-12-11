@@ -1,0 +1,2 @@
+training_samples,validation_samples,trainable_parameters,completed_epochs,best_epoch,best_val_loss,best_val_precision,best_val_recall,best_val_f1,best_val_iou,best_val_fpr,learning_rate,batch_size,threshold,training_time_seconds
+142,6,295281,30,22,0.056534563501675926,0.8826245093448893,0.9427131812761305,0.9116798045575006,0.8376944740655101,0.01129485767592199,0.001,2,0.5,1036.1547577381134

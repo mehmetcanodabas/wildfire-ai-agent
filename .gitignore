@@ -1,0 +1,130 @@
+# Ignore everything by default
+*
+
+# Allow backend source code
+!backend/
+!backend/**/
+!backend/**/*.py
+
+# Allow machine learning scripts
+!scripts/
+!scripts/**/
+!scripts/**/*.py
+
+# Allow test scripts
+!tests/
+!tests/**/
+!tests/**/*.py
+
+# Allow frontend source code and assets
+!frontend/
+!frontend/**/
+!frontend/**/*.js
+!frontend/**/*.jsx
+!frontend/**/*.ts
+!frontend/**/*.tsx
+!frontend/**/*.css
+!frontend/**/*.html
+!frontend/**/*.json
+!frontend/**/*.svg
+!frontend/**/*.png
+
+# Allow processed dataset metadata
+!data/
+!data/processed/
+!data/processed/*.csv
+
+# Allow demo dataset
+!data/demo/
+!data/demo/**/
+!data/demo/**/*.json
+!data/demo/**/*.npy
+!data/demo/**/*.pt
+
+# Allow final trained model
+!models/
+!models/wildfire_decoder.pt
+
+# Allow evaluation and training results
+!results/
+!results/**/
+!results/**/*.csv
+!results/**/*.json
+!results/**/*.png
+
+# Allow documentation
+!*.md
+!docs/
+!docs/**/
+!docs/**/*.md
+!docs/**/*.png
+
+# Allow license and third-party notices
+!/LICENSE
+!/LICENSE-DATA
+!/THIRD_PARTY_NOTICES.md
+
+# Allow dependencies
+!requirements.txt
+
+# Allow deployment configuration
+!Dockerfile
+!.dockerignore
+
+# Allow environment variable template
+!.env.example
+
+# Allow GitHub Actions workflows
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
+!.github/workflows/*.yaml
+
+# Keep the .gitignore itself
+!.gitignore
+
+# Ignore secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Ignore Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Ignore virtual environments
+.venv/
+venv/
+
+# Ignore raw datasets
+data/raw/
+
+# Ignore full training embeddings
+data/embeddings/
+
+# Ignore dataset and model caches
+.cache/
+data/.cache/
+
+# Ignore training checkpoints
+models/wildfire_decoder_checkpoint.pt
+*.pt.tmp
+
+# Ignore backup files
+*.bak
+
+# Ignore frontend dependencies and build outputs
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Ignore logs
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

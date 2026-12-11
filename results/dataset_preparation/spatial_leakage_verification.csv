@@ -1,0 +1,4 @@
+first_split,second_split,shared_uuids,shared_groups,overlapping_pairs,pairs_within_1km,min_distance_km
+train,validation,0,0,0,0,38.59447645869329
+train,test,0,0,0,0,58.96869152100947
+validation,test,0,0,0,0,104.15192196051052

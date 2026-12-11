@@ -1,0 +1,55 @@
+# Git
+.git/
+.github/
+.gitignore
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python temporary files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+
+# Frontend dependencies and build outputs
+**/node_modules/
+frontend/dist/
+frontend/build/
+
+# Raw and training datasets
+data/raw/
+data/embeddings/
+data/processed/
+
+# Dataset and application caches
+**/.cache/
+
+# Backup files
+**/*.bak
+
+# Training checkpoints
+models/wildfire_decoder_checkpoint.pt
+**/*.pt.tmp
+
+# Experimental and evaluation results
+results/
+
+# Documentation
+docs/
+**/*.md
+
+# Logs
+**/*.log
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
