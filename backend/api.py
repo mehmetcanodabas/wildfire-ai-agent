@@ -1,5 +1,6 @@
 import logging
 
+from ipaddress import ip_address
 from pathlib import Path
 from threading import RLock
 
@@ -100,20 +101,29 @@ class SessionRequest(BaseModel):
 
 def get_client_ip(request: Request):
 
+    forwarded_for = request.headers.get(
+        "x-forwarded-for",
+        ""
+    )
+
+    if forwarded_for:
+
+        candidate = forwarded_for.split(",")[0].strip()
+
+        try:
+
+            return str(ip_address(candidate))
+
+        except ValueError:
+
+            pass
+
     if request.client is None:
 
         raise HTTPException(
             status_code=400,
             detail="Client address is unavailable."
         )
-
-    print(
-        f"[IP DEBUG] "
-        f"path={request.url.path} | "
-        f"client={request.client.host} | "
-        f"forwarded={request.headers.get('x-forwarded-for')}",
-        flush=True
-    )
 
     return request.client.host
 
