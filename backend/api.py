@@ -107,6 +107,14 @@ def get_client_ip(request: Request):
             detail="Client address is unavailable."
         )
 
+    print(
+        f"[IP DEBUG] "
+        f"path={request.url.path} | "
+        f"client={request.client.host} | "
+        f"forwarded={request.headers.get('x-forwarded-for')}",
+        flush=True
+    )
+
     return request.client.host
 
 
